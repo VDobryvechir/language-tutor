@@ -1,6 +1,6 @@
 import { showError } from './Notifier';
 const globalRoot: any = window as any; 
-const apiHost = globalRoot.DvApiHost !== undefined ? globalRoot.DvApiHost :  "https://localhost:7001";
+const apiHost = globalRoot.tutorBackend !== undefined ? globalRoot.tutorBackend :  "https://localhost:7001";
 export interface ApiContextOption {
     cache?: boolean;
     isForm?: boolean;

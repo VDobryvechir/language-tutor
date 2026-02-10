@@ -1,3 +1,5 @@
+using Newtonsoft.Json.Linq;
+using System.Text;
 using System.Web;
 using static System.Net.Mime.MediaTypeNames;
 
@@ -91,6 +93,79 @@ namespace LanguageTutor.Server.Utils
             lines[lineNo] = lineStart;
             lines.Insert(lineNo + 1, lineEnd);
             return "ok: inserted at " + (lineNo+1) + " total became " + lines.Count;
+        }
+
+        public static string BreakAtEols(List<string> lines, List<int> eols)
+        {
+            StringBuilder sb = new();
+            int i = 0;
+            int n = eols.Count;
+            for(int j=0;j<n;j++)
+            {
+                if (sb.Length>0)
+                {
+                    if (j==lines.Count)
+                    {
+                        lines.Add(sb.ToString());
+                    } else
+                    {
+                        lines[j] = sb.ToString() + lines[j];
+                    }
+                    sb.Clear();
+                }
+                int m = eols[j] - (j>0 ? eols[j-1]: 0);
+                if (m < 0)
+                {
+                    throw new Exception("Wrong eols");
+                }
+                int k = j < lines.Count ? lines[j].Length : 0;
+                if (k==m)
+                {
+                    if (j==lines.Count)
+                    {
+                        lines.Add("");
+                    }
+                    continue;
+                }
+                if (k>m)
+                {
+                    sb.Append(lines[j].Substring(m));
+                    lines[j] = lines[j].Substring(0, m);
+                    continue;
+                }
+                while (i < lines.Count)
+                {
+                    if (i<=j)
+                    {
+                        i = j + 1;
+                        continue;
+                    }
+                    lines[j] += lines[i];
+                    lines[i] = "";
+                    k = lines[j].Length;
+                    if (k>m)
+                    {
+                        sb.Append(lines[j].Substring(m));
+                        lines[j] = lines[j].Substring(0, m);
+                        k = m;
+                    }
+                    if (k==m)
+                    {
+                        break;
+                    }
+                    i++;
+                }
+                if (k==m)
+                {
+                    continue;
+                }
+                return "error: not sufficient characters";
+            }
+            if (sb.Length>0)
+            {
+                return "error: extra characters";
+            }
+            return "ok: full match";
         }
 
         public static string? TemporaryTestExtraction(List<string> lines, string content)

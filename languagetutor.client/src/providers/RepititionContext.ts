@@ -1,5 +1,6 @@
 import { GeneralFormField, generateGeneralFormDefaults } from '../components/common/general-form/GeneralFormModel';
 import { RepetitionModel, RepetitionOptions } from '../models/RepetitionModel';
+import { LinesAndLang } from '../models/LinesAndLang';
 import { getLanguageOfStudy, getActiveLanguagesAsMap } from './StorageUtils';
 
 export const RepetitionOptionDefinition: GeneralFormField[] = [
@@ -274,3 +275,38 @@ export const extractSaveablePayload = (model: RepetitionModel, origin: Repetitio
     };
 };
 
+export function combineForeign(model: RepetitionModel, verse: number): LinesAndLang[] {
+    console.log("model", model); 
+    const n = model.targetLines?.length || 0;
+    const res: LinesAndLang[] = [];
+    for (let i = 0; i < n; i++) {
+        const language = model.targetLanguages[i];
+        const line = model.targetLines[i][verse];
+        if (!language || !line || !model.activeLanguages[language]) {
+            continue;   
+        }
+        res.push({
+            language,
+            text: [line],
+        });
+    }
+    return res;
+}
+
+export function combineForeignAll(model: RepetitionModel): LinesAndLang[] {
+    console.log("model", model);
+    const n = model.targetLines?.length || 0;
+    const res: LinesAndLang[] = [];
+    for (let i = 0; i < n; i++) {
+        const language = model.targetLanguages[i];
+        const line = model.targetLines[i];
+        if (!language || !line || !model.activeLanguages[language]) {
+            continue;
+        }
+        res.push({
+            language,
+            text: line,
+        });
+    }
+    return res;
+}

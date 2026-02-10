@@ -1,0 +1,9 @@
+label.MuiInputLabel-formControl {
+    color: yellow;
+}
+div.MuiInputBase-root {
+    color: #999;
+}
+div.MuiFormControl-root {
+    background-color: #222;
+}

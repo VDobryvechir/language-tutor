@@ -3,6 +3,8 @@ import translate from '../../../i18n/translate';
 import './ChapterChooser.css';
 import { Link } from 'react-router-dom';
 import { Book } from '../../../models/Book.ts';
+import ChapterEpub from './ChapterEpub.tsx';
+
 import { getBookForResource } from '../../../providers/TestMode.ts';
 
 interface Props {
@@ -35,6 +37,9 @@ const ChapterChooser = ({  }: Props) => {
                         </div>
                     </Link>
                 ))}
+                <div className="chapter-chooser__item _epub">
+                    <ChapterEpub amount={n} resource={resource} book={ book} />
+                </div>
             </div>
        </div>
     )

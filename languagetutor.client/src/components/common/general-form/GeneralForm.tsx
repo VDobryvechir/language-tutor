@@ -106,7 +106,7 @@ const GeneralForm = ({ source, setter, getter, fields }: Props) => {
             }
             const name = option.name;
             orders.forEach((vl: string) => {
-                const txt = translate(name, { n: vl });
+                const txt = translate(name,  vl );
                 selOptions.push(getMenuItem(vl, txt));
             })
         };

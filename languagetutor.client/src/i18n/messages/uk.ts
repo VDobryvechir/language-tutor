@@ -7,7 +7,7 @@ export default {
         'Add translation': 'Додати переклад',
         'Additional delay for the source text': 'Додаткова затримка для тексту джерела в секундах',
         'Additional delay for the translation': 'Додаткова затримка для перекладу в секундах',
-        'after n repetitions': 'після {n} повторень',
+        'after n repetitions': 'після {0} повторень',
         'After which repetition should the source text be shown': 'Після скількох повторень текст джерела з\'являється',
         'After which repetition should the translation be shown': 'Після скількох повторень переклад з\'являється',
         'Any': 'Будь-який',
@@ -100,6 +100,17 @@ export default {
         'nn_full': 'Нюнорск (Norwegian Nynorsk)',
         'nb_full': 'Букмоль (Norwegian Bokmål)',
         'uk_full': 'Українська (Ukrainian)',
-
+        'ru_full': 'Російська - (Russian)',
+        'it_full': 'Італійська - (Italian)',
+        'pl_full': 'Польска - (Polish)',
+        'bg_full': 'Болгарська (Bulgarian - български)',
+        'gr_full': 'Грецька (Greek - ελληνικά)',
+        'fr_full': 'Французька (French - Français)',
+        'cz_full': 'Чешська (Czech - Český)',        
+        'es_full': 'Іспанська (Spanish - español)',
+        'sv_full': 'Швецька (Swedish - svenska)',
+        'pt_full': 'Португальська (Portuguese - portuguesa)',
+        'da_full': 'Данська (Danish - dansk)',
+        '~': 'uk',
  }
 }

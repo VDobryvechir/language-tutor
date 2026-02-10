@@ -19,6 +19,11 @@ namespace LanguageTutor.Server.Services.Translators
             res.Append('>');
         }
 
+        public virtual string? PreProcessWordAdvanced(string word)
+        {
+            return null;
+        }
+
         public virtual void ProcessWord(string word, StringBuilder res)
         {
             string lowerCase = word.ToLower();
@@ -58,7 +63,54 @@ namespace LanguageTutor.Server.Services.Translators
             PreProcessWord(word, res, sb.ToString());
             res.Append(word);
             PostProcessWord(word, res);
-            res.Append(insider.ToString());
+            res.Append(insider);
+        }
+
+        public virtual void ProcessWordAdvanced(string word, LinkedTextRowProps linkedTextRowProps)
+        {
+            string lowerCase = word.ToLower();
+            StringBuilder sb = new();
+            LinkedTextBlock linkedTextBlock = new() { Txt = word, Stil = [] };
+            linkedTextRowProps.Blocks.Add(linkedTextBlock);
+            if (_dictionary.TryGetValue(lowerCase, out var monoEntry) && monoEntry!=null)
+            {
+                linkedTextBlock.Stil.Add("pairLink");
+                if (monoEntry.Gender!=null)
+                {
+                    linkedTextBlock.Stil.Add(monoEntry.Gender);
+                }
+                string declination = monoEntry.Declination == null ? "" : TextUtil.CleanJsonString(String.Join(",", monoEntry.Declination.Values.ToList()));
+                sb.Append(declination);
+                LinkedTextBlock pairDeclination = new() { Txt = "", Stil = ["pairDeclination"], Kids = [] };
+                LinkedTextBlock insider = new() { Txt = "", Stil = ["pairTotal"], Kids = [pairDeclination] };
+                linkedTextRowProps.Blocks.Add(insider);
+                if (monoEntry.Declination != null)
+                {
+                    foreach (KeyValuePair<string, string> keyPair in monoEntry.Declination)
+                    {
+                        string key = keyPair.Key;
+                        if (key.Equals("Pres") || key.Equals("Past") || key.Equals("PerfPart"))
+                        {
+                            pairDeclination.Kids.Add(new LinkedTextBlock()
+                            {
+                                Txt = TextUtil.CleanJsonString(keyPair.Value),
+                                Title = keyPair.Key,
+                                Stil = ["pairDecline", keyPair.Key]
+                            });
+                        }
+                    }
+                }
+            }
+            else
+            {
+                linkedTextBlock.Stil.Add("pairLink");
+            }
+            string? ext = PreProcessWordAdvanced(word);
+            if (ext != null)
+            {
+                linkedTextBlock.Ext = ext;
+            }
+            linkedTextBlock.Title = sb.ToString();
         }
         public virtual void PostProcessWord(string word, StringBuilder res)
         {

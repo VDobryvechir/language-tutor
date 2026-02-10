@@ -2,6 +2,23 @@
     display: flex;
     justify-content: space-around;
 }
+.repetition-play__video-verse {
+    position: relative;
+}
+.repetition-play__video-overlap {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-color: white;
+    font-size: 140%;
+}
+.repetition-play__video-verse video {
+    max-width: calc(100vw - 300px);
+    max-height: calc(100vh - 150px);
+}
+
 .repetition-play__buttons {
     display: flex;
     justify-content: space-evenly;
@@ -32,9 +49,24 @@
     width: 200px;
     padding-top: 9px;
 }
-.repetition-play__verse-slider {
-    display: flex;
-    align-items: center;
-    width: 320px;
-    justify-content: space-between;
+.repetition-play__content {
+    display:flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+}
+.repetition-play__left-panel {
+    max-width: 200px;
+}
+.repetition-play__video-iframe {
+    height: 240px;
+    width: 100%;
+    overflow: hidden;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    display: block;
+    box-sizing: border-box;
+}
+.repetition-play__lang-block {
+    min-height: 72px;
 }

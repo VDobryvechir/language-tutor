@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-ru" viewBox="0 0 640 480">
+  <path fill="#f00" d="M0 0h640v80H0z"/>
+  <path fill="#ff8400" d="M0 80h640v80H0z"/>
+  <path fill="#fff700" d="M0 160h640v80H0z"/>
+  <path fill="#0f0" d="M0 240h640v80H0z"/>
+  <path fill="#00f" d="M0 320h640v80H0z"/>
+  <path fill="#9704db" d="M0 400h640v80H0z"/>
+</svg>

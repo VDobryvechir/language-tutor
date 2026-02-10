@@ -11,6 +11,10 @@ namespace LanguageTutor.Server.Services.Translators
         public static Dictionary<string, DictionaryEntry> ReadDictionary(string path, string lang) 
         {
 		    path = path.Replace("[lang]", lang);
+            if (!System.IO.File.Exists(path))
+            {
+                path = path.Replace("all\\a_", "s_");
+            }
             string json = File.ReadAllText(path);
             Dictionary<string, DictionaryEntry>? result = JsonConvert.DeserializeObject<Dictionary<string, DictionaryEntry>>(json);
             return result ?? ([]);

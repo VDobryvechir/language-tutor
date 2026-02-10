@@ -2,7 +2,6 @@ import React, { useContext } from 'react';
 import UserContext from '../../../providers/UserContext';
 import { LOCALES, translate } from '../../../i18n';
 import FlagCircleIcon from '@mui/icons-material/FlagCircle';
-import FlagIcon from '@mui/icons-material/Flag';
 
 import Box from '@mui/material/Box';
 import Drawer from '@mui/material/Drawer';
@@ -13,17 +12,21 @@ import ListItemButton from '@mui/material/ListItemButton';
 import ListItemIcon from '@mui/material/ListItemIcon';
 import ListItemText from '@mui/material/ListItemText';
 
+const getTutorPath = () => {
+    const a = (window as any).tutorPath;
+    return a || '';
+};
 const LanguageSelector = () => {
     const { setLocale } = (useContext(UserContext) as any);
     const [open, setOpen] = React.useState(false);
     const DrawerList = (
         <Box sx={{ width: 250 }} role="presentation" onClick={() => setOpen(false)}>
             <List>
-                {Object.keys(LOCALES).map((name, index) => (
+                {Object.keys(LOCALES).map((name) => (
                     <ListItem key={(LOCALES as any)[name]} disablePadding>
                         <ListItemButton onClick={() => setLocale((LOCALES as any)[name])}>
                             <ListItemIcon>
-                                {index % 2 === 0 ? <FlagCircleIcon /> : <FlagIcon />}
+                                <img src={getTutorPath() + "/flags/" + (LOCALES as any)[name] + ".svg"} width="40" />
                             </ListItemIcon>
                             <ListItemText primary={translate((LOCALES as any)[name] + "_full")} />
                         </ListItemButton>

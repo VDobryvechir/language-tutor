@@ -18,6 +18,11 @@ namespace LanguageTutor.Server.Services.Translators
             res.Append('>');
         }
 
+        public override string? PreProcessWordAdvanced(string word) {
+            string w = HttpUtility.UrlEncode(word);
+            return _ordUrl + w;                          
+        }
+
         public override void PostProcessWord(string word, StringBuilder res)
         {
             res.Append("</a>");

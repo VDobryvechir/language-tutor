@@ -4,7 +4,7 @@
 }
 
 .chapter-chooser__title {
-    color: #303030;
+    color: yellow;
     font-size: 140%;
 }
 
@@ -26,3 +26,8 @@
     justify-content: space-between;
     margin: 5px;
 }
+    .chapter-chooser__item._epub {
+        background-color: yellow;
+        color: blueviolet !important;
+        justify-content: center;
+    }

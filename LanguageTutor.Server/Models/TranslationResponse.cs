@@ -7,4 +7,13 @@
         public string? Language { get; set; }
         public Dictionary<string, string>? WordBook { get; set; }
     }
+
+    public class AdvancedTranslationResponse
+    {
+        public required LinkedTextProps Text { get; set; }
+
+        public required string Language { get; set; }
+        public Dictionary<string, string>? WordBook { get; set; }
+    }
+
 }

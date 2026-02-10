@@ -1,0 +1,22 @@
+.chapterEpub-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.chapterEpub-circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chapterEpub-circle span {
+  font-size: 18px;
+  font-weight: 600;
+  color: green;
+}
+

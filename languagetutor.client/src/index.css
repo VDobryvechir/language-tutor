@@ -5,9 +5,9 @@
     font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
     line-height: 1.5;
     font-weight: 400;
-    color-scheme: light;
-    color: rgba(20, 20, 20, 0.87);
-    background-color: #dfd7d7;
+    color-scheme: dark;
+    color: rgba(220, 220, 220, 0.87);
+    background-color: black;
     font-synthesis: none;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
@@ -53,10 +53,10 @@ button:focus-visible {
   outline: 0;
 }
 
-@media (prefers-color-scheme: light) {
+@media (prefers-color-scheme: dark) {
   :root {
-    color: #213547;
-    background-color: #ffffff;
+    color: #d13547;
+    background-color: black;
   }
   a:hover {
     color: #747bff;
@@ -67,6 +67,7 @@ button:focus-visible {
 }
 .pair-trans {
     color: green;
+    padding-left: 4px;
 }
 .pair-orig {
     color: white;
@@ -84,7 +85,7 @@ button:focus-visible {
     color: brown;
 }
 .pair-link {
-    color: black;
+    color: #dddddd;
 }
 .pair-link.nm {
     color: blue;
@@ -115,4 +116,27 @@ button:focus-visible {
         -webkit-background-clip: text;
         color: transparent;
         display: inline-block;
+}
+button.MuiTab-textColorPrimary, input.MuiInputBase-input {
+    color: #ddd;
+}
+.pair-decline {
+    padding-left: 4px;
+}
+.pair-foreign-row {
+    display: block;
+}
+.pair-foreign {
+    color: aqua;
+    padding-right: 1px;
+}
+.pair-foreign-trans {
+    padding-left: 4px;
+    color: white;
+}
+.pair-foreign-trans._en {
+    color: yellow;
+}
+.MuiListItem-root.MuiListItem-gutters {
+    width: 400px;
 }
