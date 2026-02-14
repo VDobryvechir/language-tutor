@@ -89,6 +89,41 @@ export const clueLinesInAllSrcAndTargets = (index: number, model: RepetitionMode
     return null;
 }; 
 
+export const removeLineByIndex = (index: number, data: string[]): string[] => {
+    const ndata = data.slice();
+    if (index < ndata.length && index>=0) {
+        ndata.splice(index, 1);
+    }
+    return ndata;
+};
+
+export const removeNumbersByIndex = (index: number, data: number[]): number[] => {
+    const ndata = data.slice();
+    if (index < ndata.length) {
+        const dif = ndata[index] - (index === 0 ? 0 : ndata[index - 1]);
+        ndata.splice(index, 1);
+        if (dif > 0) {
+            for (let i = index; i < ndata.length; i++) {
+                ndata[i] -= dif;
+            }
+        }
+    }
+    return ndata;
+};
+
+export const removeLineInAllSrcTimeAndTargets = (index: number, model: RepetitionModel): RepetitionModel | null => {
+    const len = model.sourceLines.length;
+    if (index < len) {
+        const targetLines = (model.targetLines || []).map((data) => removeLineByIndex(index, data));
+        return {
+            ...model,
+            targetLines: targetLines,
+            sourceLines: removeLineByIndex(index, model.sourceLines),
+            audioPositions: removeNumbersByIndex(index, model.audioPositions),
+        }
+    }
+    return null;
+};
 
 export const splitLineByIndex = (index: number, data: string[]): string[] => {
     let ndata = data;

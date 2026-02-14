@@ -1,7 +1,14 @@
 import React, { useState, useReducer, useEffect } from 'react';
 import { RepetitionProps, extractSaveablePayload } from '../../../providers/RepititionContext';
 import translate from '../../../i18n/translate';
-import { milisecondsToTime, timeToMiliseconds, clueLinesInAllSrcAndTargets, splitLineInAllSrcAndTargets, moveWordInStringArray } from '../../../providers/AudioTextUtilities';
+import {
+    milisecondsToTime,
+    timeToMiliseconds,
+    clueLinesInAllSrcAndTargets,
+    splitLineInAllSrcAndTargets,
+    moveWordInStringArray,
+    removeLineInAllSrcTimeAndTargets
+} from '../../../providers/AudioTextUtilities';
 import TextField from '@mui/material/TextField';
 import Button from '@mui/material/Button';
 import IconButton from '@mui/material/IconButton';
@@ -29,6 +36,7 @@ import { convertToAudioTextBlocks, extractAudioTextData } from '../../../provide
 import InlineTranslation from '../inline-translation/InlineTranslation';
 import { executeTranslationsForSingleLanguage } from '../../../providers/TranslationApi';
 import EditLineDialog from '../../common/edit-line-dialog/EditLineDialog';
+import ClueLineDialog from '../../common/clue-line-dialog/ClueLineDialog';
 
 const repetitionAudioDbParams = "repetition.chapter.name";
 interface PositionTime {
@@ -81,6 +89,7 @@ const RepetitionAudio = ({ repetitionModel, setRepetitionModel, saveAudioPositio
     const [timerCounter, setTimerCounter] = useState(0);
     const [positionTime, dispatchPositionTime] = useReducer(reducePositionTime, repetitionModel, repetitionPositionInit);
     const [editCurrentLine, saveEditCurrentLine] = useState(-1);
+    const [menuCurrentLine, setMenuCurrentLine] = useState(-1);
     const initParams = useParams();
     const navigate = useNavigate();
 
@@ -327,11 +336,34 @@ const RepetitionAudio = ({ repetitionModel, setRepetitionModel, saveAudioPositio
     };
     const clueLines = (index: number) => {
         const model = clueLinesInAllSrcAndTargets(index, repetitionModel);
-        setRepetitionModelTextReload(model);
+        setRepetitionModelTextReload(model, true);
+    };
+    const removeLineSoft = (index: number) => {
+        const model = removeLineInAllSrcTimeAndTargets(index, repetitionModel);
+        setRepetitionModelTextReload(model, true);
+    };
+    const removeLineHard = (index: number) => {
+        removeLineSoft(index);
+        // TODO make a call 
+    };
+
+    const handleMenuCurrentLineClose = (menu: string, index: number) => {
+        setMenuCurrentLine(-1);
+        switch (menu) {
+            case 'Clue':
+                clueLines(index);
+                break;
+            case 'RemoveSoft':
+                removeLineSoft(index);
+                break;
+            case 'RemoveHard':
+                removeLineHard(index);
+                break;
+        }
     };
     const splitLine = (index: number) => {
         const model = splitLineInAllSrcAndTargets(index, repetitionModel);
-        setRepetitionModelTextReload(model);
+        setRepetitionModelTextReload(model, true);
     };
     const sendWordUp = (index: number) => {
         const lines = moveWordInStringArray(repetitionModel.sourceLines, index, index - 1, true);
@@ -351,10 +383,13 @@ const RepetitionAudio = ({ repetitionModel, setRepetitionModel, saveAudioPositio
             });
         }
     };
-    const setRepetitionModelTextReload = (model?: RepetitionModel | null) => {
+    const setRepetitionModelTextReload = (model?: RepetitionModel | null, wholeChange?: boolean) => {
         if (model) {
             model.monoSourceLines = undefined;
             setRepetitionModel(model);
+            if (wholeChange) {
+                dispatchPositionTime({ payload: model });
+            }
         }
     };
     const handleEditCurrentLineClose = (model?: RepetitionModel) => {
@@ -495,7 +530,7 @@ const RepetitionAudio = ({ repetitionModel, setRepetitionModel, saveAudioPositio
                                 color="inherit"
                                 aria-label="clue lines"
                                 edge="start"
-                                onClick={() => clueLines(index)}
+                                onClick={() => setMenuCurrentLine(index)}
                                 sx={{ mr: 0 }}
                             >
                                 <JoinRightIcon />
@@ -582,6 +617,11 @@ const RepetitionAudio = ({ repetitionModel, setRepetitionModel, saveAudioPositio
                 onClose={handleEditCurrentLineClose}
                 index={editCurrentLine}
                 model={repetitionModel }
+            />
+            <ClueLineDialog
+                open={menuCurrentLine >= 0}
+                index={menuCurrentLine}
+                onClose={handleMenuCurrentLineClose}
             />
         </>
     );

@@ -18,6 +18,7 @@ const storageShowWordTranslationKey = pageKey + "showWordTranslation";
 const storageShowSourceKey = pageKey + "showSource";
 const storageShowComments = pageKey + "showComments";
 const storageShowVideoKey = pageKey + "showVideo";
+const storageShowAudioVideoControlsKey = pageKey + "showVideoAudioControls";
 const storagePauseShowKey = pageKey + "pauseShow";
 
 enum PlayAction {
@@ -58,6 +59,7 @@ const RepetitionPlay = ({ repetitionModel, fireAction, initVerse, setRepetitionM
     const [playAction, setPlayAction] = useState(PlayAction.PlayIdle);
     const [pauseShow, setPauseShow] = useState(retrieveStringLocal(storagePauseShowKey, "0"));
     const [audioOnPause, setAudioOnPause] = useState(false);
+    const [showAudioVideoControls, setShowAudioVideoControls] = useState(retrieveBooleanLocal(storageShowAudioVideoControlsKey, true));
     useEffect(
         () => {
             if (playAction === PlayAction.PlayIdle) {
@@ -231,6 +233,10 @@ const RepetitionPlay = ({ repetitionModel, fireAction, initVerse, setRepetitionM
         saveBooleanLocal(storageShowVideoKey, !showVideo);
         setShowVideo(!showVideo);
     }; 
+    const showHideAudioVideoControls = (): void => {
+        saveBooleanLocal(storageShowAudioVideoControlsKey, !showAudioVideoControls);
+        setShowAudioVideoControls(!showAudioVideoControls);
+    };
     const selectPauseShow = (s: string): void => {
         saveBooleanLocal(storagePauseShowKey, s);
         setPauseShow(s);
@@ -397,6 +403,10 @@ const RepetitionPlay = ({ repetitionModel, fireAction, initVerse, setRepetitionM
                         variant="outlined"
                         onClick={showHideVideo}
                     >{translate(showVideo ? "Audio" : "Video")}</Button>
+                    <Button
+                        variant="outlined"
+                        onClick={showHideAudioVideoControls}
+                    >{translate(showAudioVideoControls ? "Hide player controls" : "Show player controls")}</Button>
                     <div>
                         {pauseShowOptions.map((option) => (
                             <label key={option} >
@@ -415,7 +425,7 @@ const RepetitionPlay = ({ repetitionModel, fireAction, initVerse, setRepetitionM
             </div>
             <div className="repetition-play__main-content">
                 {showVideo ?
-                    <div className="repetition-play__video-verse"><video controls src={repetitionModel.audioSource} id="audio-repetitor"></video>
+                    <div className="repetition-play__video-verse"><video controls={showAudioVideoControls } src={repetitionModel.audioSource} id="audio-repetitor"></video>
                         {
                             videoOnPause && (
                                 <div className="repetition-play__video-overlap">
@@ -434,7 +444,7 @@ const RepetitionPlay = ({ repetitionModel, fireAction, initVerse, setRepetitionM
                         }
                     </div>
                     :
-                    <div className="repetition-play__audio-verse"><audio controls src={repetitionModel.audioSource} id="audio-repetitor"></audio>
+                    <div className="repetition-play__audio-verse"><audio controls={ showAudioVideoControls} src={repetitionModel.audioSource} id="audio-repetitor"></audio>
                     </div>
                 }
                 <div>
