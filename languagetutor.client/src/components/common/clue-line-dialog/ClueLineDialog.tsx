@@ -1,5 +1,3 @@
-import { useState, useEffect } from 'react';
-import AddIcon from '@mui/icons-material/Add';
 import Avatar from '@mui/material/Avatar';
 import Dialog from '@mui/material/Dialog';
 import DialogTitle from '@mui/material/DialogTitle';
@@ -9,9 +7,7 @@ import ListItemAvatar from '@mui/material/ListItemAvatar';
 import ListItemButton from '@mui/material/ListItemButton';
 import ListItemText from '@mui/material/ListItemText';
 import PersonIcon from '@mui/icons-material/Person';
-import TextField from '@mui/material/TextField';
 import { blue } from '@mui/material/colors';
-import { getDbKeyList, dbPayloadResponse } from '../../../providers/IndexedStorage';
 import translate from '../../../i18n/translate';
 import "./ClueLineDialog.css";
 export interface LineBlock {

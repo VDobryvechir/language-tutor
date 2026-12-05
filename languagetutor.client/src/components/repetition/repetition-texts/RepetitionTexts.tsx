@@ -1,5 +1,6 @@
 import TranslationSource from '../../common/translation-source/TranslationSource';
 import { RepetitionProps, addNewTargetTranslation } from '../../../providers/RepititionContext';
+import {isNumeratedLineArray, renumberingLineArray, renumberingLineArrayArray} from '../../../providers/TextProcessing';
 import Button from '@mui/material/Button';
 import translate from '../../../i18n/translate';
 import './RepititionTexts.css';
@@ -11,6 +12,14 @@ const RepetitionTexts = ({ repetitionModel, setRepetitionModel }: RepetitionProp
     const refineText = (model: RepetitionModel): RepetitionModel => {
         return cleanRepetitionModelByTimeRemoving(model);
     };
+    const denumberingRepetitions = (model: RepetitionModel): RepetitionModel => {
+         const up = !isNumeratedLineArray(model.sourceLines);
+         return {
+              ...model,
+              sourceLines: renumberingLineArray(model.sourceLines, up),
+              targetLines: renumberingLineArrayArray(model.targetLines, up),  
+         };  
+    }
     const setSourceLanguage = (lang: string) => {
         setRepetitionModel({
             ...repetitionModel,
@@ -90,6 +99,10 @@ const RepetitionTexts = ({ repetitionModel, setRepetitionModel }: RepetitionProp
                     variant="outlined"
                     onClick={() => setRepetitionModel(refineText(repetitionModel))}
                 >{translate("Refine text")}</Button>
+                <Button
+                    variant="outlined"
+                    onClick={() => setRepetitionModel(denumberingRepetitions(repetitionModel))}
+                >{isNumeratedLineArray(repetitionModel.sourceLines) ? translate("Denumbering"): translate("Numbering")}</Button>
                 <Button
                     variant="outlined"
                     onClick={() => copyFirstPortion(repetitionModel.sourceLines, repetitionModel.targetLines[repetitionModel.targetLines.length-1].length, 5000)}

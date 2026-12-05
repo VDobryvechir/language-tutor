@@ -37,7 +37,7 @@
 .repetition-audio__position-grid-text {
     height: 48px;
     place-content: center;
-    padding-left: 7px;
+    padding-inline-start: 7px;
     cursor: pointer;
 }
 .repetition-audio__position-grid-text .pair-total {

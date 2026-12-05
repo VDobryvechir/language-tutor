@@ -131,7 +131,7 @@ export const getInitialRepetitionModel = (params: Partial<RepetitionModel>): Rep
     return res;
 } 
 
-const translationPriorities = ["nb", "en", "uk", "de", "pl", "nn", "it", "fr", "es", "sv", "da", "gr", "ru"];
+const translationPriorities = ["nb", "en", "uk", "de", "pl", "nn", "it", "fr", "es", "sv", "da", "el", "ru"];
 
 const dictionariesExternal: {[key:string]: string} = {
     nb: "https://ordbokene.no/nno/bm,nn/$$$",

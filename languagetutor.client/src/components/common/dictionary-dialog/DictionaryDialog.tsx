@@ -13,6 +13,7 @@ import translate from '../../../i18n/translate';
 import { DictionaryEntry, LangDictionary, DescriptionEntry, ExpressionEntry, DeclinationEntry } from '../../../models/WordDictionary';
 import { getWordLink, getGenderInfo, declinationPart, getLangsFromDescriptionEntries } from '../../../providers/LanguageUtils';
 import "./DictionaryDialog.css";
+import { getLanguageDirection } from '../../../i18n/locales';
 export interface Props {
     open: boolean;
     lang: string;
@@ -48,7 +49,7 @@ const DictionaryDialog = ({ onClose, word, entry, open, lang, langFilter }: Prop
                 {Object.keys(val).map((k: string, index: number) => (
                     <div key={k + "_" + index}>
                         <div className={"dictionary-dialog__language-name dictionary-dialog__lang_" + k}>{k ? translate(k): null}</div>
-                        <div className={"dictionary-dialog__lang_" + k}>{val[k]}</div>
+                        <div className={"dictionary-dialog__lang_" + k} dir={getLanguageDirection(k)} lang={k}>{val[k]}</div>
                     </div>)
                 )}
             </div>);
@@ -90,7 +91,7 @@ const DictionaryDialog = ({ onClose, word, entry, open, lang, langFilter }: Prop
                     <div key={fullKey + "_" + index }>
                         <div >{item.orig}</div>
                         {langs.map((lang: string) => (
-                            <div className={"dictionary-dialog__lang_" + lang} key = {fullKey + lang + index}>
+                            <div className={"dictionary-dialog__lang_" + lang} key = {fullKey + lang + index} dir={getLanguageDirection(lang)} lang={lang}>
                                 {item.tr && item.tr[lang] }
                             </div>
                         ))}

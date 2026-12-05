@@ -12,16 +12,16 @@ namespace LanguageTutor.Server.Controllers
         static public void AddCommonHeaders(HttpRequest request, HttpResponse response)
         {
             string? origin = (string) request.Headers["Origin"];
-            response.Headers.Add("Access-Control-Allow-Origin", new[] { origin ?? "*" });
-            response.Headers.Add("Access-Control-Allow-Credentials", allowCredentials);
-            response.Headers.Add("Access-Control-Max-Age", maxAge);
-            response.Headers.Add("Access-Control-Allow-Headers", allowHeaders);
+            response.Headers.Append("Access-Control-Allow-Origin", new[] { origin ?? "*" });
+            response.Headers.Append("Access-Control-Allow-Credentials", allowCredentials);
+            response.Headers.Append("Access-Control-Max-Age", maxAge);
+            response.Headers.Append("Access-Control-Allow-Headers", allowHeaders);
         }
 
         static public void AddCommonOptionHeaders(HttpRequest request, HttpResponse response)
         {
             AddCommonHeaders(request, response);
-            response.Headers.Add("Access-Control-Allow-Methods", allowMethods);
+            response.Headers.Append("Access-Control-Allow-Methods", allowMethods);
         }
     }
 }

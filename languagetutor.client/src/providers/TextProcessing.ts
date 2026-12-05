@@ -275,3 +275,69 @@ export const separateTextToLines = (data: string): string[] => {
     return res;
 };
 
+export const denumerateLine = (s: string): string => {
+   let i = 0;
+   while (i<s.length && s[i]>='0' && s[i]<='9') {
+      i++;
+   }
+   if (i && i<s.length && s[i]==='.') {
+       return s.substring(i+1).trim();
+   }
+   return s;
+}
+
+export const numerateLine = (s: string, n: number): string => {
+    return n + ". " + denumerateLine(s);
+}
+
+export const isNumeratedLine = (s: string): boolean => {
+   let i = 0;
+   while (i<s.length && s[i]>='0' && s[i]<='9') {
+      i++;
+   }
+   return i>0 && i<s.length && s[i]==='.';    
+}
+
+export const denumerateLineArray = (s: string[]): string[] => {
+   if (!s) {
+       return s;
+   }
+   const n = s.length;
+   for(let i=0;i<n;i++) {
+      s[i] = denumerateLine(s[i]);
+   }
+   return s;
+}
+
+export const isNumeratedLineArray = (s: string[]): boolean => {
+   return (s?.length && s[0] && isNumeratedLine(s[0])) || false;
+}
+
+export const numerateLineArray = (s: string[]): string[] => {
+   if (!s) {
+       return s;
+   }
+   const n = s.length;
+   for(let i=0;i<n;i++) {
+      s[i] = numerateLine(s[i], i+1);
+   }
+   return s;
+}
+
+export const renumberingLineArray = (s: string[], up:boolean): string[] => {
+   if (!s) {
+       return s;
+   }
+   return up ? numerateLineArray(s) : denumerateLineArray(s);
+}
+
+export const renumberingLineArrayArray = (s: string[][], up:boolean): string[][] => {
+   if (!s?.length) {
+       return s;
+   }
+   const n = s.length;
+   for(let i=0;i<n;i++) {
+       s[i] = renumberingLineArray(s[i], up);
+   } 
+   return s;
+}

@@ -97,6 +97,7 @@ const EditLineDialog = ({ onClose, model, open, index }: Props) => {
                                             fullWidth
                                             onChange={(event: React.ChangeEvent<HTMLInputElement>) => handleChange(event, item.key)}
                                             value={item.value}
+                                            inputProps={{ dir: 'auto' }}
                                         />
                                     </span>
                                 </div>

@@ -34,7 +34,7 @@ const LanguageChooser = ({ language, labelTitle, selectorLabel, setLanguage }: P
                 <MenuItem value={"it"} > Italiano </MenuItem>
                 <MenuItem value={"es"} > Español </MenuItem>
                 <MenuItem value={"fr"} > Français </MenuItem>
-                <MenuItem value={"gr"} > ελληνικά </MenuItem>
+                <MenuItem value={"el"} > ελληνικά </MenuItem>
                 <MenuItem value={"ru"} > Русский </MenuItem>
                 <MenuItem value={"pl"} > Polski </MenuItem>
                 <MenuItem value={"da"} > Dansk </MenuItem>
@@ -42,6 +42,13 @@ const LanguageChooser = ({ language, labelTitle, selectorLabel, setLanguage }: P
                 <MenuItem value={"bg"} > Български </MenuItem>
                 <MenuItem value={"pt"} > Portuguesa </MenuItem>
                 <MenuItem value={"cz"} > český </MenuItem>
+                <MenuItem value={"ro"} > Română </MenuItem>
+                <MenuItem value={"hu"} > Magyar </MenuItem>
+                <MenuItem value={"fi"} > Suomi </MenuItem>
+                <MenuItem value={"et"} > Eesti </MenuItem>
+                <MenuItem value={"lv"} > Latviešu </MenuItem>
+                <MenuItem value={"lt"} > Lietuvių </MenuItem>
+                <MenuItem value={"he"} > עברית </MenuItem>
             </Select>
        </FormControl>
     );

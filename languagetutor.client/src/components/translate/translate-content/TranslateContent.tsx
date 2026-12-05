@@ -12,6 +12,7 @@ import { ComprehensiveResponse } from '../../../models/ComprehensiveResponse.ts'
 import DictionaryDialog from '../../common/dictionary-dialog/DictionaryDialog';
 import { WordDictionary } from '../../../models/WordDictionary';
 import { convertToLangFilter } from '../../../providers/LanguageUtils.ts';
+import { getLanguageDirection } from '../../../i18n/locales';
 
 const TranslateContent = () => {
     const [origin, setOrigin] = React.useState(getLanguageOfStudy());
@@ -73,7 +74,7 @@ const TranslateContent = () => {
             <Box>
                 <div>
                     {product.map((item: TranslationResponse) => (
-                        <div key={item.language} className="translate-content__product">
+                        <div key={item.language} className="translate-content__product" dir={getLanguageDirection(item.language)} lang={item.language}>
                             <div className="translate-content__product-lang">
                                 { translate(item.language) }
                             </div>

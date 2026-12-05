@@ -24,6 +24,7 @@ const TranslationText = ({ hint, setLines, lines}: Props) => {
                 fullWidth
                 onChange={handleChange}
                 rows={10}
+                inputProps={{ dir: 'auto' }}
                 value={ data }
             />
         </div>

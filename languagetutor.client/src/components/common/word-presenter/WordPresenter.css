@@ -4,7 +4,7 @@
 }
 .word-presenter__orig {
     color: #000;
-    margin-left: 7px;
+    margin-inline-start: 7px;
 }
 .word-presenter__sep {
     color: #888;

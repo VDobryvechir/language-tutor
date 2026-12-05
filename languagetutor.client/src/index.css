@@ -67,7 +67,7 @@ button:focus-visible {
 }
 .pair-trans {
     color: green;
-    padding-left: 4px;
+    padding-inline-start: 4px;
 }
 .pair-orig {
     color: white;
@@ -121,17 +121,17 @@ button.MuiTab-textColorPrimary, input.MuiInputBase-input {
     color: #ddd;
 }
 .pair-decline {
-    padding-left: 4px;
+    padding-inline-start: 4px;
 }
 .pair-foreign-row {
     display: block;
 }
 .pair-foreign {
     color: aqua;
-    padding-right: 1px;
+    padding-inline-end: 1px;
 }
 .pair-foreign-trans {
-    padding-left: 4px;
+    padding-inline-start: 4px;
     color: white;
 }
 .pair-foreign-trans._en {

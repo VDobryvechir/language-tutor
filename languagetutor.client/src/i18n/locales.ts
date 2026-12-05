@@ -13,9 +13,22 @@ export const LOCALES = {
     DANISH: 'da',
     FRENCH: 'fr',
     SPANISH: 'es',
-    GREEK: 'gr',
-    PORTUGUESE: 'pt', 
+    GREEK: 'el',
+    PORTUGUESE: 'pt',
+    HEBREW: 'he',
+    ROMANIAN: 'ro',
+    LATVIAN: 'lv',
+    LITHUANIAN: 'lt',
+    HUNGARIAN: 'hu',
+    ESTONIAN: 'et',
+    FINNISH: 'fi',
 };
-export const ALL_LOCALES = ['en','nb','nn','de','uk','pl','fr','es','it','gr','ru','bg','cz','sv','da','pt'];
+export const ALL_LOCALES = ['en','nb','nn','de','uk','pl','fr','es','it','el','ru','bg','cz','sv','da','pt','he','ro','lv','lt','hu','et','fi'];
 
 export const DEFAULT_LOCALE = LOCALES.BOKMAL;
+
+export type TextDirection = 'ltr' | 'rtl';
+
+export const RTL_LOCALES = [LOCALES.HEBREW];
+
+export const getLanguageDirection = (lang?: string): TextDirection => lang && RTL_LOCALES.includes(lang) ? 'rtl' : 'ltr';

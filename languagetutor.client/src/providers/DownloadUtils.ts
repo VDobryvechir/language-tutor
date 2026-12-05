@@ -57,3 +57,42 @@ export const extractAudioTextData = (payload: AudioTextData, model: RepetitionMo
         targetLines: targetLines,
     }
 } 
+
+export const downloadJson = (data: any, fileName: string): void => {
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+    const linkUrl = window.URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = linkUrl;
+    link.download = fileName;
+    document.body.appendChild(link);
+    link.click();
+    link.parentNode!.removeChild(link);
+    window.URL.revokeObjectURL(linkUrl);
+};
+
+export const convertToAudioJson = (model: RepetitionModel, audioKey: string): any => {
+    const positions = model.audioPositions || [];
+    const startMs: number[] = [];
+    const endMs: number[] = [];
+    for (let i = 0; i < positions.length; i++) {
+        startMs.push(i === 0 ? 0 : positions[i - 1]);
+        endMs.push(positions[i]);
+    }
+    const sentences: { [lang: string]: string[] } = {};
+    sentences[model.sourceLanguage] = model.sourceLines || [];
+    const n = model.targetLanguages.length;
+    for (let i = 0; i < n; i++) {
+        sentences[model.targetLanguages[i]] = model.targetLines[i] || [];
+    }
+    return {
+        audio: {
+            [model.sourceLanguage]: {
+                url: model.audioSource,
+                audio_key: audioKey,
+                start_ms: startMs,
+                end_ms: endMs,
+            },
+        },
+        sentences: sentences,
+    };
+};

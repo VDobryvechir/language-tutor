@@ -13,7 +13,14 @@ import da from './da';
 import pt from './pt';
 import es from './es';
 import fr from './fr';
-import gr from './gr';
+import el from './el';
+import he from './he';
+import ro from './ro';
+import lv from './lv';
+import lt from './lt';
+import hu from './hu';
+import et from './et';
+import fi from './fi';
 
 export default {
   ...en,
@@ -31,5 +38,12 @@ export default {
     ...pt,
     ...es,
     ...fr,
-    ...gr,
+    ...el,
+    ...he,
+    ...ro,
+    ...lv,
+    ...lt,
+    ...hu,
+    ...et,
+    ...fi,
 }

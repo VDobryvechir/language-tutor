@@ -1,12 +1,15 @@
 import { ChapterModel } from '../models/ChapterModel';
 import { RepetitionModel } from '../models/RepetitionModel';
 
-export const getLanguageOfStudy = () => localStorage.getItem('lang') || 'nb';
+// Greek used the non-standard code "gr" before; values stored by older versions are migrated to "el".
+const migrateLanguageCode = (lng: string): string => lng === 'gr' ? 'el' : lng;
+
+export const getLanguageOfStudy = () => migrateLanguageCode(localStorage.getItem('lang') || 'nb');
 
 export const setLanguageOfStudy = (lng: string) => localStorage.setItem('lang', lng);
 
 export const getActiveLanguagesAsArray = (): string[] => {
-    const s = (localStorage.getItem('activeLanguages') || "").split(",");
+    const s = (localStorage.getItem('activeLanguages') || "").split(",").map(migrateLanguageCode);
     const langs = s.length && s[0] ? s : ['nb', 'en', 'uk', 'de', 'pl'];
     return langs;
 }

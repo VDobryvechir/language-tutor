@@ -1,4 +1,5 @@
 import { createContext, useState } from 'react';
+import DirectionProvider from './DirectionProvider';
 
 export const UserContext = createContext<any>(null);
 interface Props {
@@ -39,7 +40,9 @@ export const UserContextProvider = ({ children, defaultLocale }: Props) => {
    };
 
    return (
-     <UserContext.Provider value={value}> {children} </UserContext.Provider> 
+     <UserContext.Provider value={value}>
+         <DirectionProvider locale={locale}> {children} </DirectionProvider>
+     </UserContext.Provider>
    );
 };
 

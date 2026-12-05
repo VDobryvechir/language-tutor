@@ -32,11 +32,12 @@ import { showError } from '../../../providers/Notifier';
 import { RepetitionModel } from '../../../models/RepetitionModel';
 import WordPresenter from '../../common/word-presenter/WordPresenter';
 import { useParams, useNavigate } from 'react-router-dom';
-import { convertToAudioTextBlocks, extractAudioTextData } from '../../../providers/DownloadUtils';
+import { convertToAudioTextBlocks, extractAudioTextData, convertToAudioJson } from '../../../providers/DownloadUtils';
 import InlineTranslation from '../inline-translation/InlineTranslation';
 import { executeTranslationsForSingleLanguage } from '../../../providers/TranslationApi';
 import EditLineDialog from '../../common/edit-line-dialog/EditLineDialog';
 import ClueLineDialog from '../../common/clue-line-dialog/ClueLineDialog';
+import { getLanguageDirection } from '../../../i18n/locales';
 
 const repetitionAudioDbParams = "repetition.chapter.name";
 interface PositionTime {
@@ -573,7 +574,7 @@ const RepetitionAudio = ({ repetitionModel, setRepetitionModel, saveAudioPositio
                             </IconButton>
 
                         </div>
-                        <div className="repetition-audio__position-grid-text" onClick={() => audioVerse(index)} style={{ backgroundColor: step === index ? 'white' : 'inherit' }}>
+                        <div className="repetition-audio__position-grid-text" dir={getLanguageDirection(repetitionModel.sourceLanguage)} lang={repetitionModel.sourceLanguage} onClick={() => audioVerse(index)} style={{ backgroundColor: step === index ? 'white' : 'inherit' }}>
                             {index + 1}. {repetitionModel.monoSourceLines && repetitionModel.monoSourceLines[index] ?
                                 <span dangerouslySetInnerHTML={{ __html: repetitionModel.monoSourceLines[index] }}></span>
                                  : line
@@ -602,6 +603,7 @@ const RepetitionAudio = ({ repetitionModel, setRepetitionModel, saveAudioPositio
                     url="/api/document/download"
                     method="POST"
                     payload={prepareDownloadData}
+                    jsonPayload={(name: string) => convertToAudioJson(repetitionModel, name)}
                     fileName={parseAudioName(repetitionModel.audioSource)}
                 /> : null
             }

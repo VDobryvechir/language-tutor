@@ -10,6 +10,7 @@ import { PerWordInfo } from '../../../models/RepetitionModel';
 import InlineTranslation from '../inline-translation/InlineTranslation';
 import { executeChapterEpub } from '../../../providers/TranslationApi';
 import { showError, showInfo } from '../../../providers/Notifier';
+import { getLanguageDirection } from '../../../i18n/locales';
 
 const pageKey = "repetitionPlay_";
 const storageDictionaryKey = pageKey + "dictionary";
@@ -296,7 +297,7 @@ const RepetitionPlay = ({ repetitionModel, fireAction, initVerse, setRepetitionM
         const longVerse = longList ? longList[verse - 1] : null;
 
         return (
-            <div key={lang} className="repetition-play__lang-block">
+            <div key={lang} className="repetition-play__lang-block" dir={getLanguageDirection(lang)} lang={lang}>
                 <div>
                     {showComments &&
                         <span className="repetition-play__present-lang">
