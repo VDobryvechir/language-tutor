@@ -6,7 +6,7 @@
     "chapters": 50,
     "translate": {"en":"Genesis","nb":"","nn":"","uk":"Буття","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -15,7 +15,7 @@
     "chapters": 40,
     "translate": {"en":"Exodus","nb":"","nn":"","uk":"Вихід","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -24,7 +24,7 @@
     "chapters": 27,
     "translate": {"en":"Leviticus","nb":"","nn":"","uk":"Левит","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -33,7 +33,7 @@
     "chapters": 36,
     "translate": {"en":"Numbers","nb":"","nn":"","uk":"Числа","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -42,7 +42,7 @@
     "chapters": 34,
     "translate": {"en":"Deuteronomy","nb":"","nn":"","uk":"Повторення Закону","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -51,7 +51,7 @@
     "chapters": 24,
     "translate": {"en":"Joshua","nb":"","nn":"","uk":"Iсус Навин","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -60,7 +60,7 @@
     "chapters": 21,
     "translate": {"en":"Judges","nb":"","nn":"","uk":"Книга Суддiв","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -69,7 +69,7 @@
     "chapters": 4,
     "translate": {"en":"Ruth","nb":"","nn":"","uk":"Рут","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -78,7 +78,7 @@
     "chapters": 31,
     "translate": {"en":"1 Samuel","nb":"","nn":"","uk":"1-а Самуїлова","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -87,7 +87,7 @@
     "chapters": 24,
     "translate": {"en":"2 Samuel","nb":"","nn":"","uk":"2-а Самуїлова","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -96,7 +96,7 @@
     "chapters": 22,
     "translate": {"en":"1 Kings","nb":"","nn":"","uk":"1-а царiв","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -105,7 +105,7 @@
     "chapters": 25,
     "translate": {"en":"1 Kings","nb":"","nn":"","uk":"2-а царiв","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -114,7 +114,7 @@
     "chapters": 29,
     "translate": {"en":"1 Chronicles","nb":"","nn":"","uk":"1-а хронiки","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -123,7 +123,7 @@
     "chapters": 36,
     "translate": {"en":"2 Chronicles","nb":"","nn":"","uk":"2-а хронiки","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -132,7 +132,7 @@
     "chapters": 10,
     "translate": {"en":"Ezra","nb":"","nn":"","uk":"Ездра","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -141,7 +141,7 @@
     "chapters": 13,
     "translate": {"en":"Nehemiah","nb":"","nn":"","uk":"Неемія","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -150,7 +150,7 @@
     "chapters": 10,
     "translate": {"en":"Esther","nb":"","nn":"","uk":"Естер","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -159,7 +159,7 @@
     "chapters": 42,
     "translate": {"en":"Job","nb":"","nn":"","uk":"Йов","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -168,7 +168,7 @@
     "chapters": 150,
     "translate": {"en":"Psalms","nb":"","nn":"","uk":"Псалми","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -177,7 +177,7 @@
     "chapters": 31,
     "translate": {"en":"Proverbs","nb":"","nn":"","uk":"Приповiстi","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -186,7 +186,7 @@
     "chapters": 12,
     "translate": {"en":"Ecclesiastes","nb":"","nn":"","uk":"Екклезiяст","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -195,7 +195,7 @@
     "chapters": 8,
     "translate": {"en":"Song of Solomon","nb":"","nn":"","uk":"Пiсня над пiснями","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -204,7 +204,7 @@
     "chapters": 66,
     "translate": {"en":"Isaiah","nb":"","nn":"","uk":"Iсая","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -213,7 +213,7 @@
     "chapters": 52,
     "translate": {"en":"Jeremiah","nb":"","nn":"","uk":"Єремiя","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -222,7 +222,7 @@
     "chapters": 5,
     "translate": {"en":"Lamentations","nb":"","nn":"","uk":"Плач Єремiї","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -231,7 +231,7 @@
     "chapters": 48,
     "translate": {"en":"Ezekiel","nb":"","nn":"","uk":"Єзекiїль","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -240,7 +240,7 @@
     "chapters": 12,
     "translate": {"en":"Daniel","nb":"","nn":"","uk":"Даниїл","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -249,7 +249,7 @@
     "chapters": 14,
     "translate": {"en":"Hosea","nb":"","nn":"","uk":"Осiя","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -258,7 +258,7 @@
     "chapters": 3,
     "translate": {"en":"Joel","nb":"","nn":"","uk":"Йоїл","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -267,7 +267,7 @@
     "chapters": 9,
     "translate": {"en":"Amos","nb":"","nn":"","uk":"Амос","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -276,7 +276,7 @@
     "chapters": 1,
     "translate": {"en":"Obadiah","nb":"","nn":"","uk":"Овдiй","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -285,7 +285,7 @@
     "chapters": 4,
     "translate": {"en":"Jonah","nb":"","nn":"","uk":"Йона","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -294,7 +294,7 @@
     "chapters": 7,
     "translate": {"en":"Micah","nb":"","nn":"","uk":"Михей","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -303,7 +303,7 @@
     "chapters": 3,
     "translate": {"en":"Nahum","nb":"","nn":"","uk":"Наум","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -312,7 +312,7 @@
     "chapters": 3,
     "translate": {"en":"Habakkuk","nb":"","nn":"","uk":"Авакум","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -321,7 +321,7 @@
     "chapters": 3,
     "translate": {"en":"Zephaniah","nb":"","nn":"","uk":"Софонiя","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -330,7 +330,7 @@
     "chapters": 2,
     "translate": {"en":"Haggai","nb":"","nn":"","uk":"Огiй","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -339,7 +339,7 @@
     "chapters": 14,
     "translate": {"en":"Zechariah","nb":"","nn":"","uk":"Захарiя","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -348,7 +348,7 @@
     "chapters": 4,
     "translate": {"en":"Malachi","nb":"","nn":"","uk":"Малахiї","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -357,7 +357,7 @@
     "chapters": 28,
     "translate": {"en":"Matthew","nb":"","nn":"","uk":"Вiд Матвiя","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -366,7 +366,7 @@
     "chapters": 16,
     "translate": {"en":"Mark","nb":"","nn":"","uk":"Вiд Марка","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -375,7 +375,7 @@
     "chapters": 24,
     "translate": {"en":"Luke","nb":"","nn":"","uk":"Вiд Луки","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -384,7 +384,7 @@
     "chapters": 21,
     "translate": {"en":"John","nb":"","nn":"","uk":"Вiд Iвана","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -393,7 +393,7 @@
     "chapters": 28,
     "translate": {"en":"Acts","nb":"","nn":"","uk":"Дiї","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -402,7 +402,7 @@
     "chapters": 16,
     "translate": {"en":"Romans","nb":"","nn":"","uk":"До римлян","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -411,7 +411,7 @@
     "chapters": 16,
     "translate": {"en":"1 Corinthians","nb":"","nn":"","uk":"1-е до коринтян","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -420,7 +420,7 @@
     "chapters": 13,
     "translate": {"en":"2 Corinthians","nb":"","nn":"","uk":"2-е до коринтян","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -429,7 +429,7 @@
     "chapters": 6,
     "translate": {"en":"Galatians","nb":"","nn":"","uk":"До галатiв","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -438,7 +438,7 @@
     "chapters": 6,
     "translate": {"en":"Ephesians","nb":"","nn":"","uk":"До ефесян","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -447,7 +447,7 @@
     "chapters": 4,
     "translate": {"en":"Philippians","nb":"","nn":"","uk":"До филип'ян","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -456,7 +456,7 @@
     "chapters": 4,
     "translate": {"en":"Colossians","nb":"","nn":"","uk":"До колоссян","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -465,7 +465,7 @@
     "chapters": 5,
     "translate": {"en":"1 Thessalonians","nb":"","nn":"","uk":"1-е до солунян","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -474,7 +474,7 @@
     "chapters": 3,
     "translate": {"en":"2 Thessalonians","nb":"","nn":"","uk":"2-е до солунян","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -483,7 +483,7 @@
     "chapters": 6,
     "translate": {"en":"1 Timothy","nb":"","nn":"","uk":"1-е Тимофiю","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -492,7 +492,7 @@
     "chapters": 4,
     "translate": {"en":"2 Timothy","nb":"","nn":"","uk":"2-е Тимофiю","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -501,7 +501,7 @@
     "chapters": 3,
     "translate": {"en":"Titus","nb":"","nn":"","uk":"До Тита","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -510,7 +510,7 @@
     "chapters": 1,
     "translate": {"en":"Philemon","nb":"","nn":"","uk":"До Филимона","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -519,7 +519,7 @@
     "chapters": 13,
     "translate": {"en":"Hebrews","nb":"","nn":"","uk":"До євреїв","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -528,7 +528,7 @@
     "chapters": 5,
     "translate": {"en":"James","nb":"","nn":"","uk":"Якова","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -537,7 +537,7 @@
     "chapters": 5,
     "translate": {"en":"1 Peter","nb":"","nn":"","uk":"1-е Петра","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -546,7 +546,7 @@
     "chapters": 3,
     "translate": {"en":"2 Peter","nb":"","nn":"","uk":"2-е Петра","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -555,7 +555,7 @@
     "chapters": 5,
     "translate": {"en":"1 John","nb":"","nn":"","uk":"1-е Iвана","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -564,7 +564,7 @@
     "chapters": 1,
     "translate": {"en":"2 John","nb":"","nn":"","uk":"2-е Iвана","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -573,7 +573,7 @@
     "chapters": 1,
     "translate": {"en":"3 John","nb":"","nn":"","uk":"3-е Iвана","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -582,7 +582,7 @@
     "chapters": 1,
     "translate": {"en":"Jude","nb":"","nn":"","uk":"Юда","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "bible",
@@ -591,7 +591,7 @@
     "chapters": 22,
     "translate": {"en":"Revelation","nb":"","nn":"","uk":"Об'явлення","de":"","pl":"",
                   "es":"","fr":"","it":"","da":"","sv":"","ru":"",
-                  "el":"","pt":"","bg":"","cz":""} 
+                  "el":"","pt":"","bg":"","cs":""} 
 },
 {
     "resource": "godinorsk",

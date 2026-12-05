@@ -1,8 +1,9 @@
 import { ChapterModel } from '../models/ChapterModel';
 import { RepetitionModel } from '../models/RepetitionModel';
 
-// Greek used the non-standard code "gr" before; values stored by older versions are migrated to "el".
-const migrateLanguageCode = (lng: string): string => lng === 'gr' ? 'el' : lng;
+// Non-standard codes used before ("gr" for Greek, "cz" for Czech); values stored by older versions are migrated to ISO 639-1.
+const legacyLanguageCodes: { [key: string]: string } = { gr: 'el', cz: 'cs' };
+const migrateLanguageCode = (lng: string): string => legacyLanguageCodes[lng] || lng;
 
 export const getLanguageOfStudy = () => migrateLanguageCode(localStorage.getItem('lang') || 'nb');
 

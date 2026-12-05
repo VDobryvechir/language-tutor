@@ -7,7 +7,7 @@ import it from './it';
 import ru from './ru';
 import pl from './pl';
 import bg from './bg';
-import cz from './cz';
+import cs from './cs';
 import sv from './sv';
 import da from './da';
 import pt from './pt';
@@ -32,7 +32,7 @@ export default {
     ...ru,
     ...pl,
     ...bg,
-    ...cz,
+    ...cs,
     ...sv,
     ...da,
     ...pt,

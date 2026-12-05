@@ -8,7 +8,7 @@ export const LOCALES = {
     RUSSIAN: 'ru',
     ITALIAN: 'it',
     BULGARIAN: 'bg',
-    CZECH: 'cz',
+    CZECH: 'cs',
     SWEDISH: 'sv',
     DANISH: 'da',
     FRENCH: 'fr',
@@ -23,7 +23,7 @@ export const LOCALES = {
     ESTONIAN: 'et',
     FINNISH: 'fi',
 };
-export const ALL_LOCALES = ['en','nb','nn','de','uk','pl','fr','es','it','el','ru','bg','cz','sv','da','pt','he','ro','lv','lt','hu','et','fi'];
+export const ALL_LOCALES = ['en','nb','nn','de','uk','pl','fr','es','it','el','ru','bg','cs','sv','da','pt','he','ro','lv','lt','hu','et','fi'];
 
 export const DEFAULT_LOCALE = LOCALES.BOKMAL;
 

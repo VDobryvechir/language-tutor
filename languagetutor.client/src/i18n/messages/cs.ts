@@ -91,7 +91,7 @@ export default {
         'Verse': 'Verš',
         'en': 'Anglický',
         'bg': 'Bulharský',
-        'cz': 'Český',
+        'cs': 'Český',
         'de': 'Německý',
         'nn': 'Nynorsk',
         'nb': 'Bokmål',
@@ -123,7 +123,7 @@ export default {
         'bg_full': 'Bulharský (Bulgarian - български)',
         'el_full': 'Řecký (Greek - ελληνικά)',
         'fr_full': 'Francouzský (French - Français)',
-        'cz_full': 'Český (Czech)',        
+        'cs_full': 'Český (Czech)',        
         'es_full': 'Španělský (Spanish - español)',
         'sv_full': 'Švédský (Swedish - svenska)',
         'pt_full': 'Portugalský (Portuguese - portuguesa)',
@@ -135,6 +135,6 @@ export default {
         'hu_full': 'Maďarský (Hungarian - magyar)',
         'et_full': 'Estonský (Estonian - eesti)',
         'fi_full': 'Finský (Finnish - suomi)',
-        '~': 'cz',
+        '~': 'cs',
  }
 }

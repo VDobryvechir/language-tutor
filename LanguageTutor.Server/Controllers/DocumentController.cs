@@ -174,7 +174,7 @@ namespace LanguageTutor.Server.Controllers
             return s[(pos + 6)..].Trim();
         }
 
-        private static readonly string[] defLangs = ["nb", "uk", "en", "de", "fr", "nn", "el", "da", "ru", "es", "sv", "pl", "bg", "cz", "pt", "he", "ro", "lv", "lt", "hu", "et", "fi"];
+        private static readonly string[] defLangs = ["nb", "uk", "en", "de", "fr", "nn", "el", "da", "ru", "es", "sv", "pl", "bg", "cs", "pt", "he", "ro", "lv", "lt", "hu", "et", "fi"];
         private static readonly HashSet<string> defLangSet = new(defLangs);
 
         private static AudioTextBlock[] GetAudioTextBlocks(DataTable table, int startColumn)
