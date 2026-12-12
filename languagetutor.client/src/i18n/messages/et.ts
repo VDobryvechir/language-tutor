@@ -112,6 +112,8 @@ export default {
         'hu': 'Ungari',
         'et': 'Eesti',
         'fi': 'Soome',
+        'nl': 'Hollandi',
+        'tr': 'Türgi',
         'en_full': 'Inglise (English)',
         'bg_full': 'Bulgaaria (Bulgarian - български)',
         'cs_full': 'Tšehhi (Czech - Český)',
@@ -135,6 +137,8 @@ export default {
         'hu_full': 'Ungari (Hungarian - magyar)',
         'et_full': 'Eesti (Estonian)',
         'fi_full': 'Soome (Finnish - suomi)',
+        'nl_full': 'Hollandi (Dutch - Nederlands)',
+        'tr_full': 'Türgi (Turkish - Türkçe)',
         '~': 'et',
     }
 }

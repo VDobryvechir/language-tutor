@@ -21,6 +21,8 @@ import lt from './lt';
 import hu from './hu';
 import et from './et';
 import fi from './fi';
+import nl from './nl';
+import tr from './tr';
 
 export default {
   ...en,
@@ -46,4 +48,6 @@ export default {
     ...hu,
     ...et,
     ...fi,
+    ...nl,
+    ...tr,
 }

@@ -22,8 +22,10 @@ export const LOCALES = {
     HUNGARIAN: 'hu',
     ESTONIAN: 'et',
     FINNISH: 'fi',
+    DUTCH: 'nl',
+    TURKISH: 'tr',
 };
-export const ALL_LOCALES = ['en','nb','nn','de','uk','pl','fr','es','it','el','ru','bg','cs','sv','da','pt','he','ro','lv','lt','hu','et','fi'];
+export const ALL_LOCALES = ['en','nb','nn','de','uk','pl','fr','es','it','el','ru','bg','cs','sv','da','pt','he','ro','lv','lt','hu','et','fi','nl','tr'];
 
 export const DEFAULT_LOCALE = LOCALES.BOKMAL;
 

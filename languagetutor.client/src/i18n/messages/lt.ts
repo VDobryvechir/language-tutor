@@ -112,6 +112,8 @@ export default {
         'hu': 'Vengrų',
         'et': 'Estų',
         'fi': 'Suomių',
+        'nl': 'Olandų',
+        'tr': 'Turkų',
         'en_full': 'Anglų (English)',
         'bg_full': 'Bulgarų (Bulgarian - български)',
         'cs_full': 'Čekų (Czech - Český)',
@@ -135,6 +137,8 @@ export default {
         'hu_full': 'Vengrų (Hungarian - magyar)',
         'et_full': 'Estų (Estonian - eesti)',
         'fi_full': 'Suomių (Finnish - suomi)',
+        'nl_full': 'Olandų (Dutch - Nederlands)',
+        'tr_full': 'Turkų (Turkish - Türkçe)',
         '~': 'lt',
     }
 }

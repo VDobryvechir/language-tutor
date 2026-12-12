@@ -112,6 +112,8 @@ export default {
         'hu': 'Húngaro',
         'et': 'Estoniano',
         'fi': 'Finlandês',
+        'nl': 'Neerlandês',
+        'tr': 'Turco',
         'en_full': 'Inglês (English)',
         'de_full': 'Alemão (German - Deutsch)',
         'nn_full': 'Nynorsk (Norwegian - Norueguês)',
@@ -135,6 +137,8 @@ export default {
         'hu_full': 'Húngaro (Hungarian - magyar)',
         'et_full': 'Estoniano (Estonian - eesti)',
         'fi_full': 'Finlandês (Finnish - suomi)',
+        'nl_full': 'Neerlandês (Dutch - Nederlands)',
+        'tr_full': 'Turco (Turkish - Türkçe)',
         '~': 'pt',
  }
 }

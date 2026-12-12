@@ -114,6 +114,16 @@
   "code": "fi",
   "translate": {"en":"Finnish","de":"Finnisch","nn":"finsk","nb":"finsk","uk":"фінська","ru":"финский","pl":"fiński","fr":"finnois","it":"finlandese","es":"finlandés","el":"φινλανδική","sv":"finska","da":"finsk"}
 },
+{
+  "name": "Nederlands",
+  "code": "nl",
+  "translate": {"en":"Dutch","de":"Niederländisch","nn":"nederlandsk","nb":"nederlandsk","uk":"нідерландська","ru":"нидерландский","pl":"niderlandzki","fr":"néerlandais","it":"olandese","es":"neerlandés","el":"ολλανδική","sv":"nederländska","da":"nederlandsk","tr":"felemenkçe"}
+},
+{
+  "name": "Türkçe",
+  "code": "tr",
+  "translate": {"en":"Turkish","de":"Türkisch","nn":"tyrkisk","nb":"tyrkisk","uk":"турецька","ru":"турецкий","pl":"turecki","fr":"turc","it":"turco","es":"turco","el":"τουρκική","sv":"turkiska","da":"tyrkisk","nl":"Turks"}
+},
 
 ]
 
