@@ -114,6 +114,7 @@ export default {
         'fi': 'Finlandês',
         'nl': 'Neerlandês',
         'tr': 'Turco',
+        'ar': 'Árabe',
         'en_full': 'Inglês (English)',
         'de_full': 'Alemão (German - Deutsch)',
         'nn_full': 'Nynorsk (Norwegian - Norueguês)',
@@ -139,6 +140,7 @@ export default {
         'fi_full': 'Finlandês (Finnish - suomi)',
         'nl_full': 'Neerlandês (Dutch - Nederlands)',
         'tr_full': 'Turco (Turkish - Türkçe)',
+        'ar_full': 'Árabe (Arabic - العربية)',
         '~': 'pt',
  }
 }

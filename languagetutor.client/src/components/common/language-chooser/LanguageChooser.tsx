@@ -51,6 +51,7 @@ const LanguageChooser = ({ language, labelTitle, selectorLabel, setLanguage }: P
                 <MenuItem value={"lv"} > Latviešu </MenuItem>
                 <MenuItem value={"lt"} > Lietuvių </MenuItem>
                 <MenuItem value={"he"} > עברית </MenuItem>
+                <MenuItem value={"ar"} > العربية </MenuItem>
             </Select>
        </FormControl>
     );

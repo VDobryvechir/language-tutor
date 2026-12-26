@@ -114,6 +114,7 @@ export default {
         'fi': 'Soome',
         'nl': 'Hollandi',
         'tr': 'Türgi',
+        'ar': 'Araabia',
         'en_full': 'Inglise (English)',
         'bg_full': 'Bulgaaria (Bulgarian - български)',
         'cs_full': 'Tšehhi (Czech - Český)',
@@ -139,6 +140,7 @@ export default {
         'fi_full': 'Soome (Finnish - suomi)',
         'nl_full': 'Hollandi (Dutch - Nederlands)',
         'tr_full': 'Türgi (Turkish - Türkçe)',
+        'ar_full': 'Araabia (Arabic - العربية)',
         '~': 'et',
     }
 }

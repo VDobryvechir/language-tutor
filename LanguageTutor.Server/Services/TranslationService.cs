@@ -22,6 +22,9 @@ namespace LanguageTutor.Server.Services
             DictionaryFixer.SetDictionaryPath(wordBookPath);
         }
 
+        // Arabic comma, semicolon, question mark and full stop: they separate words like their ASCII counterparts
+        private static bool IsArabicPunctuation(char c) => c is '\u060C' or '\u061B' or '\u061F' or '\u06D4';
+
         public List<string> TranslateToLanguage(string sourceLanguage, string destLanguage, List<string> text, out Dictionary<string,string> wordBook) 
         {
             ITranslator translator = TranslatorFactory.GetTranslatorInstance(sourceLanguage, destLanguage, dictionaryFile, wordBookPath);
@@ -38,7 +41,7 @@ namespace LanguageTutor.Server.Services
                 for (int i = 0; i < n; i++)
                 {
                     char c = s[i];
-                    if (c >= 'a' && c <= 'z' || c >= 'A' && c <= 'Z' || c == '-' && word.Length>0 || c>=128)
+                    if (c >= 'a' && c <= 'z' || c >= 'A' && c <= 'Z' || c == '-' && word.Length>0 || c>=128 && !IsArabicPunctuation(c))
                     {
                         word.Append(c);
                     }
@@ -80,7 +83,7 @@ namespace LanguageTutor.Server.Services
                 {
                     char c = s[i];
                     if (c >= 'a' && c <= 'z' || c >= 'A' && c <= 'Z' || c == '-' && word.Length > 0 || 
-                        (c >= 128 && c!= '«' && c!= '»'))
+                        (c >= 128 && c!= '«' && c!= '»' && !IsArabicPunctuation(c)))
                     {
                         if (res.Length > 0)
                         {

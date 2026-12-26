@@ -114,6 +114,7 @@ export default {
         'fi': 'פינית',
         'nl': 'הולנדית',
         'tr': 'טורקית',
+        'ar': 'ערבית',
         'en_full': 'אנגלית (English)',
         'bg_full': 'בולגרית (Bulgarian - български)',
         'cs_full': 'צ\'כית (Czech - Český)',
@@ -139,6 +140,7 @@ export default {
         'fi_full': 'פינית (Finnish - suomi)',
         'nl_full': 'הולנדית (Dutch - Nederlands)',
         'tr_full': 'טורקית (Turkish - Türkçe)',
+        'ar_full': 'ערבית (Arabic - العربية)',
         '~': 'he',
     }
 }

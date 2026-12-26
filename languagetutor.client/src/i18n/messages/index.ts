@@ -23,6 +23,7 @@ import et from './et';
 import fi from './fi';
 import nl from './nl';
 import tr from './tr';
+import ar from './ar';
 
 export default {
   ...en,
@@ -50,4 +51,5 @@ export default {
     ...fi,
     ...nl,
     ...tr,
+    ...ar,
 }

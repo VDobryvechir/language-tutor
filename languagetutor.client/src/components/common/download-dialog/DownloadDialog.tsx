@@ -25,7 +25,7 @@ export interface Props {
 
 const darkThemes: Partial<Record<Direction, Theme>> = {};
 
-// Keeps the page's text direction (RTL for Hebrew) inside the dark dialog theme.
+// Keeps the page's text direction (RTL for Hebrew and Arabic) inside the dark dialog theme.
 const getDarkTheme = (outer: Theme): Theme => {
     const direction = outer?.direction || 'ltr';
     return darkThemes[direction] ??= createTheme({

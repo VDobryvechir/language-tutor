@@ -114,6 +114,7 @@ export default {
         'fi': 'Somu',
         'nl': 'Nīderlandiešu',
         'tr': 'Turku',
+        'ar': 'Arābu',
         'en_full': 'Angļu (English)',
         'bg_full': 'Bulgāru (Bulgarian - български)',
         'cs_full': 'Čehu (Czech - Český)',
@@ -139,6 +140,7 @@ export default {
         'fi_full': 'Somu (Finnish - suomi)',
         'nl_full': 'Nīderlandiešu (Dutch - Nederlands)',
         'tr_full': 'Turku (Turkish - Türkçe)',
+        'ar_full': 'Arābu (Arabic - العربية)',
         '~': 'lv',
     }
 }

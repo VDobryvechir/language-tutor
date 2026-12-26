@@ -67,17 +67,17 @@
 {
   "name": "Български",
   "code": "bg",
-  "translate": {"de":"Dänisch","nn":"dansk","nb":"dansk","uk":"датська","ru":"датский","pl":"duński","fr":"danoise","it":"danese","es":"danés","el":"δανέζικη","sv":"danska","en":"Danish"}
+  "translate": {"en":"Bulgarian","de":"Bulgarisch","nn":"bulgarsk","nb":"bulgarsk","uk":"болгарська","ru":"болгарский","pl":"bułgarski","fr":"bulgare","it":"bulgaro","es":"búlgaro","el":"βουλγαρική","sv":"bulgariska","da":"bulgarsk"}
 },
 {
   "name": "čeština",
   "code": "cs",
-  "translate": {"de":"Dänisch","nn":"dansk","nb":"dansk","uk":"датська","ru":"датский","pl":"duński","fr":"danoise","it":"danese","es":"danés","el":"δανέζικη","sv":"danska","en":"Danish"}
+  "translate": {"en":"Czech","de":"Tschechisch","nn":"tsjekkisk","nb":"tsjekkisk","uk":"чеська","ru":"чешский","pl":"czeski","fr":"tchèque","it":"ceco","es":"checo","el":"τσεχική","sv":"tjeckiska","da":"tjekkisk"}
 },
 {
-  "name": "",
+  "name": "Português",
   "code": "pt",
-  "translate": {"de":"Dänisch","nn":"dansk","nb":"dansk","uk":"датська","ru":"датский","pl":"duński","fr":"danoise","it":"danese","es":"danés","el":"δανέζικη","sv":"danska","en":"Danish"}
+  "translate": {"en":"Portuguese","de":"Portugiesisch","nn":"portugisisk","nb":"portugisisk","uk":"португальська","ru":"португальский","pl":"portugalski","fr":"portugais","it":"portoghese","es":"portugués","el":"πορτογαλική","sv":"portugisiska","da":"portugisisk"}
 },
 {
   "name": "עברית",
@@ -123,6 +123,11 @@
   "name": "Türkçe",
   "code": "tr",
   "translate": {"en":"Turkish","de":"Türkisch","nn":"tyrkisk","nb":"tyrkisk","uk":"турецька","ru":"турецкий","pl":"turecki","fr":"turc","it":"turco","es":"turco","el":"τουρκική","sv":"turkiska","da":"tyrkisk","nl":"Turks"}
+},
+{
+  "name": "العربية",
+  "code": "ar",
+  "translate": {"en":"Arabic","de":"Arabisch","nn":"arabisk","nb":"arabisk","uk":"арабська","ru":"арабский","pl":"arabski","fr":"arabe","it":"arabo","es":"árabe","el":"αραβική","sv":"arabiska","da":"arabisk","nl":"Arabisch","tr":"Arapça"}
 },
 
 ]
